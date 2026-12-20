@@ -2,13 +2,16 @@
 
 ## Aufbau mit WLAN V3
 
+Für M3 bis M5 gilt die mit der Lehrperson vereinbarte LCD-Erweiterung. Die Anzeige «SCHARF» übernimmt die Aufgabe der ursprünglich vorgesehenen grünen LED. Bei Alarm und nach dem Ausschalten ändert sich der Anzeigetext.
+
 Nach dem Einschalten den PIR-Vorlauf von 60 s abwarten. Nur eine Änderung auf einmal vornehmen. Das LCD und die Thonny-Ausgabe gemeinsam beobachten. Die Zeitangaben beziehen sich auf Alarmanlage_Schwarz_Jaeggi.mp4, einzelne Wartezeiten sind im Film gekürzt.
 
 | Ziel | Prüfung | Beobachtung |
 | --- | --- | --- |
 | M1, M2, W1, W2 | In AUS kurz drücken, Ausgangszeit 10 s | Ein Countdown, zehn kurze Töne, danach SCHARF. Der Film zeigt den ersten Durchlauf ab 00:16. |
-| M3, M4, W3 | Vor dem PIR bewegen, Eintrittszeit 5 s verstreichen lassen, dann mit der Karte ausschalten | EINTRITT, ALARM, rotes Blinken und Dauerton. Nach Quittierung 019 statt 018. Die vorgesehene grüne LED fehlt. |
-| M5 | Im Eintritt kurz drücken, im weiteren Versuch einen Manipulationsalarm per Taster beenden | In beiden Fällen AUS. Rote LED und Summer aus. Die separate grüne LED ist am Aufbau nicht prüfbar. |
+| M3 | Nach Ablauf der Ausgangszeit die Anzeige prüfen und vor den PIR treten | Das LCD zeigt SCHARF. Bei Bewegung beginnt die eingestellte Eintrittszeit von 5 s. Anschliessend folgt der Alarm. |
+| M4, W3 | Die Eintrittszeit verstreichen lassen und erst danach mit der Karte quittieren | Die Anzeige wechselt auf Alarm. Rot blinkt und der Dauerton bleibt bis zur Quittierung aktiv. Danach steht der Zähler auf 019 statt 018. |
+| M5 | Während der Eintrittszeit kurz drücken und im nächsten Versuch einen Manipulationsalarm per Taster beenden | In beiden Fällen kehrt die Anlage zu AUS zurück. Die rote LED und der Buzzer sind aus. |
 | W3 | Zwei weitere Durchläufe im separaten Hörtest | Je ein Alarm, Zähler von 12 über 13 auf 14. |
 | RFID | Eine unbekannte Karte dreimal mit Abstand vorlegen | Nach zwei Ablehnungen Manipulationsalarm, Stand 020. |
 | WLAN | Mit dem Handy die lokale Seite aufrufen | Status und Ereignisse sichtbar. |
@@ -31,6 +34,6 @@ Tests: 29 Fehler: 0 Abweichungen: 0 Übersprungen: 0
 | [test_ausgaenge.py](tests/test_ausgaenge.py) | 1 | Zwei Durchläufe durch die Hauptschleife mit nachgebildeten GPIOs, einmal mit und einmal ohne grüne LED |
 | [test_speicher.py](tests/test_speicher.py) | 7 | Leerer Flash, Auswahl und Rückgriff auf gültige Revision, E04, Prellen, kurzer Störimpuls, langer Tastendruck |
 
-Die grüne LED ist im Abgabecode optional. Die Anzeige «Offline» bei fehlendem WLAN und der zusätzliche Ausgang wurden am PC geprüft. Der gefilmte Aufbau lief mit der bisherigen Version. Eine Simulation liefert keine Aussage über Lautstärke, Funkreichweite oder Verdrahtung.
+Eine zusätzliche grüne LED ist als Option im Code vorgesehen. Für den vereinbarten Aufbau ist der Ausgang deaktiviert. Die Anzeige «Offline» bei fehlendem WLAN und der zusätzliche Ausgang wurden am PC geprüft. Der gefilmte Aufbau lief mit der bisherigen Version. Eine Simulation liefert keine Aussage über Lautstärke, Funkreichweite oder Verdrahtung.
 
 Hilfsmittel für Testentwurf und Auswertung waren OpenAI ChatGPT und Codex.

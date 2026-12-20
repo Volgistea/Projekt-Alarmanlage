@@ -37,7 +37,9 @@ Der ESP32 überwacht einen Raum. Nach der Ausgangszeit löst eine Bewegung sofor
 | RC522 | SS 27, RST 4, SCK 18, MOSI 23, MISO 19, Versorgung 3,3 V |
 | LCD 1602A | RS 13, E 14, D4 bis D7 an 16, 17, 21, 22 |
 
-Im gefilmten Aufbau zeigt das LCD «SCHARF» an. Eine separate grüne LED fehlt. Dafür bleibt `GRUEN_PIN = None`. Erst nach dem Anschluss einer eigenen LED mit Vorwiderstand an einem geeigneten freien Ausgang dessen Nummer eintragen. Die optionale Anzeige ist nur in SCHARF aktiv.
+Auf Wunsch der Lehrperson haben wir die Anzeige erweitert. Im ursprünglichen Plan war eine grüne LED für den scharfen Zustand vorgesehen. Im vereinbarten Aufbau zeigt das LCD 1602A «SCHARF» an. Es zeigt ausserdem den Countdown, den Alarmgrund und die Anzahl der Alarme. Die rote LED und der Buzzer bleiben die Alarmgeber.
+
+Für den dokumentierten Aufbau gilt `GRUEN_PIN = None`. Der zusätzliche Ausgang ist eine Option für eine zweite Anzeige. Er wird nur im Zustand SCHARF aktiv.
 
 ## Diagnose
 
