@@ -50,6 +50,16 @@ Im gefilmten Aufbau zeigt das LCD «SCHARF» an. Eine separate grüne LED fehlt.
 
 Die Anlage ist ein Schulversuch. Der Taster kann den Alarm ohne Karte beenden. Der Leser vergleicht Kartenkennungen. Die lokale Webseite verwendet HTTP. Der Zugriff auf das WLAN gehört deshalb nur auf die beteiligten Testgeräte.
 
+## Tests am PC
+
+Die Dateien `pruefen.py` und `tests/` bleiben auf dem PC. Mit lokalem Python im Projektordner ausführen.
+
+```sh
+python pruefen.py
+```
+
+Am 20.12.2026 liefen in Thonny mit Python 3.14.10 alle 29 Tests durch. Die [Testübersicht](TESTS.md) trennt die beobachteten Reaktionen am Aufbau von den Prüfungen mit simulierten Eingängen.
+
 ## Quellen
 
 Die verwendeten technischen Unterlagen sind direkt an den betreffenden Programmteilen verlinkt. Die Projektdokumentation enthält das vollständige Verzeichnis. OpenAI ChatGPT und Codex unterstützten die Entwicklung, Fehlersuche, Tests und Dokumentation.
